@@ -40,7 +40,7 @@ The first "wow" moment happens during onboarding, before a user even touches the
 
 The 14-day trial is calibrated to this activation arc. Most users will go through the full import → pantry → shop → cook loop two or three times within two weeks. By then, the pantry is populated, the expiration tracking is surfacing useful nudges, and the app has become part of how they run their kitchen. They convert because the tool has already changed their behavior, not because a trial is about to expire.
 
-## 🔧 How Soufflé thinks
+## How Soufflé thinks
 
 Soufflé's core promise is that your pantry is always accurate. The moment it isn't, the shopping list breaks, the consumption tracking breaks, and the whole loop falls apart. Every technical decision works backward from that constraint.
 
