@@ -56,7 +56,9 @@ This is the same class of problem I work on in my day job. I'm a backend softwar
 
 ## Monetization strategy
 
-Soufflé uses a hard paywall with a 14-day free trial that converts to a yearly plan at $34.99/year, the primary subscription. A monthly option at $4.99/month is available but intentionally has no trial attached, nudging users toward the annual commitment that maximizes LTV. These are starting hypotheses, and the infrastructure is already in place to test them.
+Soufflé uses a hard paywall with a 14-day free trial. The trial length isn't arbitrary. The app's value only clicks once someone has gone through the full loop a few times: import a recipe, check what's in the pantry, generate a shopping list, cook, and watch the pantry update itself. That takes at least two or three cooking cycles to really land. Fourteen days gives users enough runway to build that habit and see the benefit firsthand, so they're converting because the app has already changed how they run their kitchen, not because a trial clock is running out.
+
+The trial converts to a yearly plan at $34.99/year, the primary subscription. A monthly option at $4.99/month is available but intentionally has no trial attached, nudging users toward the annual commitment that maximizes LTV. These are starting hypotheses, and the infrastructure is already in place to test them.
 
 The entire monetization layer is built on RevenueCat. Subscription products are managed through Offerings and Packages rather than being hardcoded, so I can adjust pricing remotely without shipping an app update. The paywall itself is built with RevenueCat's Paywall templates and loaded via the SDK. I've already changed pricing and copy through the dashboard without touching code. Feature access is gated through Entitlements, keeping purchase logic cleanly separated from feature logic. And because the paywall is fully remote, I can run A/B tests through RevenueCat's Experiments (trial length, price anchoring, paywall placement) without waiting on App Store review cycles.
 
