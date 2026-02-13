@@ -4,7 +4,7 @@ We've all been there. You're scrolling TikTok, you see Eitan make the most incre
 
 I save dozens of recipes a month and cook maybe two of them. Not because I don't want to cook, but because the gap between finding a recipe and actually making it is filled with friction that no existing app fully solves. There are recipe managers that collect links. Grocery apps that organize shopping lists. Inventory trackers that log what's in your fridge. But they all stop short. You end up bouncing between three different apps, manually copying ingredients from one into another, and still losing track of what you actually have at home. Nobody closes the full loop from discovery to dinner.
 
-It's not a motivation problem. It's an infrastructure problem.
+It's not a motivation problem. It's an design problem.
 
 And if you share a kitchen with roommates, a partner, or family, every friction point multiplies. Who bought what? What's already in the pantry? Who can't eat peanuts? These are small questions that kill cooking momentum before it starts.
 
@@ -12,7 +12,7 @@ That's why I built Soufflé.
 
 ## What Soufflé does
 
-Soufflé turns saved recipes into home-cooked meals. The whole app is built around one loop: save a recipe → know what's in your kitchen → shop only what's missing → cook step-by-step → your pantry updates automatically.
+Soufflé turns saved recipes into home-cooked meals. The whole app is built around one core loop: save a recipe → know what's in your kitchen → shop only what's missing → cook step-by-step → your pantry updates automatically and everything syncs to your household.
 
 **Import any recipe instantly.** Paste a link from TikTok, Instagram, a food blog, anywhere. The AI extracts the full ingredient list, quantities, and instructions. The recipe lands in your library, organized and ready to cook.
 
