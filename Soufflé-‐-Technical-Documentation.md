@@ -27,7 +27,7 @@ Soufflé is a seven-service backend written in Go with a native SwiftUI iOS clie
 | inventory-service | Pantry ingredients, expiration tracking |
 | consumption-service | Cost analytics, waste tracking, rollback support |
 | grocery-list-service | Shopping lists, item management |
-| recipe-service  Recipe CRUD, URL/image/video import, Gemini extraction |
+| recipe-service | Recipe CRUD, URL/image/video import, Gemini extraction |
 | sse-gateway | Real-time event broadcasting (HTTP only) |
 
 **Shared packages** (`pkg/`) provide auth middleware, DynamoDB client, RabbitMQ pub/sub, error types, structured logging (Zap), resilience (circuit breakers + retry), and 7 protobuf service definitions.
