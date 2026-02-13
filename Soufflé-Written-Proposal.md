@@ -14,23 +14,27 @@ That's why I built Soufflé.
 
 Soufflé turns saved recipes into home-cooked meals. The whole app is built around one core loop: save a recipe → know what's in your kitchen → shop only what's missing → cook step-by-step → your pantry updates automatically and everything syncs to your household.
 
-**Import any recipe instantly.** Paste a link from TikTok, a food blog, anywhere. The AI processes the actual video — not just the caption — catching ingredients shown on screen and instructions only mentioned out loud. The recipe lands in your library, organized and ready to cook.
+**Import any recipe instantly.** 
+Paste a link from TikTok, a food blog, anywhere. The AI processes the actual video — not just the caption — catching ingredients shown on screen and instructions only mentioned out loud. The recipe lands in your library, organized and ready to cook.
 
 ![Pasting a recipe link and watching the full ingredient list and instructions populate automatically](https://github.com/user-attachments/assets/5cabf3b1-6df3-46c4-880e-7478422989ea)
 
-**Know what's already in your kitchen.** Scan packaged items with the barcode scanner, which captures package size, servings, and ingredients automatically. For produce, meats, and whole foods, the visual food scanner lets you quick-add items just by pointing your camera. Your pantry tracks what you have and when things are expiring so nothing goes to waste.
+**Know what's already in your kitchen.** 
+Scan packaged items with the barcode scanner, which captures package size, servings, and ingredients automatically. For produce, meats, and whole foods, the visual food scanner lets you quick-add items just by pointing your camera. Your pantry tracks what you have and when things are expiring so nothing goes to waste.
 
 ![Scanning a barcode and watching the item, package size, and expiration populate in the pantry](https://github.com/user-attachments/assets/bdbb1d8e-23a6-47bd-92fb-50285e888bf3)
 
-**Shop only for what you need.** Tap a recipe and Soufflé cross-references the ingredients against your pantry. It builds a shopping list with only what's missing. No duplicates, no guesswork, no buying garlic for the fifth time because you forgot you already had three heads.
+**Shop only for what you need.** 
+Tap a recipe and Soufflé cross-references the ingredients against your pantry — even when the names don't match. "Scallions" in a recipe matches "green onions" in your pantry. It builds a shopping list with only what's missing. No duplicates, no guesswork, no buying garlic for the fifth time because you forgot you already had three heads.
 
-**Cook with confidence.** Step-by-step cooking mode walks you through each instruction at your own pace. When you finish, the app automatically deducts what you used from your pantry. No manual bookkeeping.
+**Cook with confidence.** 
+Step-by-step cooking mode walks you through each instruction at your own pace. When you finish, the app automatically deducts what you used from your pantry. No manual bookkeeping.
 
-![Advancing through cooking steps and the pantry updating automatically after completing the recipe](GIF_URL_HERE)
+**Built for households, not just individuals.** 
+Everyone in your home sees the same pantry. When your roommate scans the groceries they just bought, the items show up for you instantly. No more double-buying. Every household member sets their own dietary preferences and allergens, and on every recipe page, Soufflé shows exactly who can safely eat it. Three out of four people can have it? That's still dinner. You just know who needs a swap.
 
-**Built for households, not just individuals.** Everyone in your home sees the same pantry. When your roommate scans the groceries they just bought, the items show up for you instantly. No more double-buying. Every household member sets their own dietary preferences and allergens, and on every recipe page, Soufflé shows exactly who can safely eat it. Three out of four people can have it? That's still dinner. You just know who needs a swap.
-
-**Cook tonight, waste less tomorrow.** Missing an ingredient? Soufflé offers AI-powered substitutions so you can still cook instead of making another grocery run. Behind the scenes, the app tracks your household's usage patterns and food waste, giving you real data on how to save money and throw away less.
+**Cook tonight, waste less tomorrow.** 
+Missing an ingredient? Soufflé offers AI-powered substitutions so you can still cook instead of making another grocery run. Behind the scenes, the app tracks your household's usage patterns and food waste, giving you real data on how to save money and throw away less.
 
 ## Who this is for and how they get hooked
 
