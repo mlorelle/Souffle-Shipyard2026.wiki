@@ -26,7 +26,7 @@ Scan packaged items with the barcode scanner, which captures package size, servi
 
 ![Scanning a barcode and watching the item, package size, and expiration populate in the pantry](https://github.com/user-attachments/assets/bdbb1d8e-23a6-47bd-92fb-50285e888bf3)
 
-![Scanning a whole food item](https://github.com/user-attachments/assets/ee9e880f-4834-4982-aa43-7f44f6153d71)
+![Scanning a whole food item](https://github.com/user-attachments/assets/2d71d215-f779-48aa-a3e7-d774a54ec3ae)
 
 **Shop only for what you need.** 
 
