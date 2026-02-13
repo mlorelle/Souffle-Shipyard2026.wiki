@@ -14,7 +14,7 @@ That's why I built Soufflé.
 
 Soufflé turns saved recipes into home-cooked meals. The whole app is built around one core loop: save a recipe → know what's in your kitchen → shop only what's missing → cook step-by-step → your pantry updates automatically and everything syncs to your household.
 
-**Import any recipe instantly.** Paste a link from TikTok, Instagram, a food blog, anywhere. The AI extracts the full ingredient list, quantities, and instructions. The recipe lands in your library, organized and ready to cook.
+**Import any recipe instantly.** Paste a link from TikTok, a food blog, anywhere. The AI processes the actual video — not just the caption — catching ingredients shown on screen and instructions only mentioned out loud. The recipe lands in your library, organized and ready to cook.
 
 ![Pasting a recipe link and watching the full ingredient list and instructions populate automatically](https://github.com/user-attachments/assets/5cabf3b1-6df3-46c4-880e-7478422989ea)
 
