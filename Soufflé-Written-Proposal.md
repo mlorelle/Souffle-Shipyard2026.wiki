@@ -16,7 +16,7 @@ Soufflé turns saved recipes into home-cooked meals. The whole app is built arou
 
 **Import any recipe instantly.** Paste a link from TikTok, Instagram, a food blog, anywhere. The AI extracts the full ingredient list, quantities, and instructions. The recipe lands in your library, organized and ready to cook.
 
-![Pasting a recipe link and watching the full ingredient list and instructions populate automatically](GIF_URL_HERE)
+![Pasting a recipe link and watching the full ingredient list and instructions populate automatically](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjM1NDB1ejEzZDFjb2o0eTI4c2c4a2J0aXg3YTZqZHN6d2Zma3l1YSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3psg6pEzAIB1iZAvRW/giphy.gif)
 
 **Know what's already in your kitchen.** Scan packaged items with the barcode scanner, which captures package size, servings, and ingredients automatically. For produce, meats, and whole foods, the visual food scanner lets you quick-add items just by pointing your camera. Your pantry tracks what you have and when things are expiring so nothing goes to waste.
 
