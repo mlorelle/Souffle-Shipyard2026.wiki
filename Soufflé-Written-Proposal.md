@@ -26,6 +26,8 @@ Scan packaged items with the barcode scanner, which captures package size, servi
 
 ![Scanning a barcode and watching the item, package size, and expiration populate in the pantry](https://github.com/user-attachments/assets/bdbb1d8e-23a6-47bd-92fb-50285e888bf3)
 
+![Scanning a whole food item](https://github.com/user-attachments/assets/ee9e880f-4834-4982-aa43-7f44f6153d71)
+
 **Shop only for what you need.** 
 
 Tap a recipe and Soufflé cross-references the ingredients against your pantry — even when the names don't match. "Scallions" in a recipe matches "green onions" in your pantry. It builds a shopping list with only what's missing. No duplicates, no guesswork, no buying garlic for the fifth time because you forgot you already had three heads.
