@@ -20,7 +20,7 @@ Soufflé turns saved recipes into home-cooked meals. The whole app is built arou
 
 **Know what's already in your kitchen.** Scan packaged items with the barcode scanner, which captures package size, servings, and ingredients automatically. For produce, meats, and whole foods, the visual food scanner lets you quick-add items just by pointing your camera. Your pantry tracks what you have and when things are expiring so nothing goes to waste.
 
-![Scanning a barcode and watching the item, package size, and expiration populate in the pantry](GIF_URL_HERE)
+![Scanning a barcode and watching the item, package size, and expiration populate in the pantry](https://github.com/user-attachments/assets/bdbb1d8e-23a6-47bd-92fb-50285e888bf3)
 
 **Shop only for what you need.** Tap a recipe and Soufflé cross-references the ingredients against your pantry. It builds a shopping list with only what's missing. No duplicates, no guesswork, no buying garlic for the fifth time because you forgot you already had three heads.
 
